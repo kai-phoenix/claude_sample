@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>テトリス</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>テトリス</h1>
+        <div class="game-wrapper">
+            <div class="game-board" id="gameBoard"></div>
+            <div class="sidebar">
+                <div class="info">
+                    <p>Score: <span id="score">0</span></p>
+                    <p>Level: <span id="level">1</span></p>
+                    <p>Lines: <span id="lines">0</span></p>
+                </div>
+                <div class="controls">
+                    <p>← → : Move</p>
+                    <p>↓ : Drop</p>
+                    <p>↑ : Rotate</p>
+                    <p>Space : Hard Drop</p>
+                    <p>R : Restart</p>
+                </div>
+                <button id="startButton" class="btn">Start Game</button>
+                <button id="pauseButton" class="btn">Pause</button>
+            </div>
+        </div>
+        <div id="gameOverMessage" class="game-over-message" style="display: none;">
+            <div class="message-content">
+                <h2>GAME OVER</h2>
+                <p>Final Score: <span id="finalScore">0</span></p>
+                <button id="restartButton" class="btn">Press R to Restart</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.container {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+.game-wrapper {
+    display: flex;
+    gap: 20px;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(10, 30px);
+    grid-gap: 1px;
+    padding: 10px;
+    background: #111;
+    border: 2px solid #666;
+    border-radius: 5px;
+}
+
+.grid-cell {
+    width: 30px;
+    height: 30px;
+    background: #333;
+    border: 1px solid #555;
+    border-radius: 2px;
+}
+
+.grid-cell.filled {
+    background-color: inherit;
+    border: 1px solid #fff;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 150px;
+}
+
+.info {
+    background: #333;
+    padding: 15px;
+    border-radius: 5px;
+    color: white;
+}
+
+.info p {
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+.info span {
+    font-weight: bold;
+    color: #4ade80;
+}
+
+.controls {
+    background: #333;
+    padding: 15px;
+    border-radius: 5px;
+    color: #ccc;
+    font-size: 0.9em;
+}
+
+.controls p {
+    margin-bottom: 8px;
+}
+
+.btn {
+    padding: 10px 15px;
+    background: #4ade80;
+    color: #222;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #22c55e;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.game-over-message {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.9);
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    z-index: 1000;
+    border: 3px solid #f00;
+}
+
+.message-content h2 {
+    color: #ff0000;
+    font-size: 3em;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+}
+
+.message-content p {
+    color: white;
+    font-size: 1.5em;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+    .game-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .sidebar {
+        width: 100%;
+        max-width: 300px;
+    }
+}
